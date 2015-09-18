@@ -42,7 +42,7 @@ To contribute without using a cloud IDE or vagrant, you'll need to do the follow
 * Install either [RVM](https://rvm.io/rvm/install) or [rbenv](https://github.com/sstephenson/rbenv).
 * Use RVM or rbenv to install Ruby 2.1.2.
 * Install the Bundler gem (`gem install bundler`).
-* Install Postgres and configure it so that Rails can connect properly. (The simplest way to install Postgres on OS X is to use [Postgres.app](). You can find detailed configuration instructions in [this Slack post]().)
+* Install Postgres and configure it so that Rails can connect properly. (The simplest way to install Postgres on OS X is to use [Postgres.app](http://postgresapp.com/). You can find detailed configuration instructions in [this Slack post](https://ridewithmeapp.slack.com/files/kyaroch/F089ZSBJ7/Configuring_Postgres_on_your_local_machine).)
 
 More detailed setup instructions follow:
 
