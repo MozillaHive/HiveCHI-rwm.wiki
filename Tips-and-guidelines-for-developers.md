@@ -1,3 +1,5 @@
 ###Tips and gotchas for developers
+* All new CSS and JavaScript should be placed in `app/assets/stylesheets/` and `app/assets/javascripts/` respectively. When working on a view, try to move inline CSS and JS that already exists.
 * Never manually edit `db/schema.rb`. Always create a migration instead.
+* Run the tests (`rake spec`) before creating a pull request, to make sure you haven't broken anything. If the tests need to be updated, try to either update them or consult [Kevin](https://github.com/kyaroch) on Slack (depending on your knowledge of RSpec).
 * Think twice before creating a new controller action (or a new controller). The standard [RESTful routes](http://guides.rubyonrails.org/routing.html#crud-verbs-and-actions) are usually enough. If you need to modify the behavior of an action, try passing parameters to it.
