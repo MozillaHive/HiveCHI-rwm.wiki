@@ -7,3 +7,4 @@
 * [Rails style guide](https://github.com/bbatsov/rails-style-guide)
 
 ### Other learning resources
+* [jQuery Mobile documentation](http://api.jquerymobile.com/)
