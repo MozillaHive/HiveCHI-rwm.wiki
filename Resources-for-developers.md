@@ -1,4 +1,6 @@
 ### Ruby learning resources
+* [Codecademy](https://www.codecademy.com/tracks/ruby)
+* [RubyMonk](https://rubymonk.com/)
 * [Ruby style guide](https://github.com/bbatsov/ruby-style-guide)
 
 ### Rails learning resources
